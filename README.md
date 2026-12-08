@@ -51,7 +51,7 @@
 
 **Languages, backend & data**<br/>
 <img src="https://skillicons.dev/icons?i=py,java,fastapi,mysql,pytorch&theme=dark" alt="Python, Java, FastAPI, MySQL, PyTorch"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white" alt="SQL"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
 <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
 <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle"/>
@@ -74,7 +74,7 @@
 
 - **B.Sc. Computer Engineering**, Pontificia Universidad Católica del Perú (2021 – 2026). Scholarship holder, top third.
 - **Back-End Specialization**, Oracle Next Education (Alura Latam), 2025.
-- IEEE Computer Society PUCP (Projects) · AAII PUCP (Co-director of Communications).
+- IEEE Computer Society PUCP (Projects) · AAII PUCP (Publicity Co-director).
 - 🇵🇪 Spanish (native) · 🇬🇧 English (advanced).
 
 <p align="center"><sub>Every stage is a cord; every knot, a piece of evidence. That is how <i>Quipu</i> got its name.</sub></p>
