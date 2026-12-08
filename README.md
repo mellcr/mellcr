@@ -24,13 +24,14 @@
 
 ## 🧵 Featured work
 
-| Project | Type | What it does & stack | Link |
-| :-- | :-- | :-- | :--: |
-| **Quipu**<br/><sub>Undergraduate thesis · PUCP · 2025–now</sub> | 🤖 LLM agent | **Answers with evidence, asks when in doubt.** Turns natural-language questions about a multi-product fintech into validated analytical plans, resolves each metric against its definition, and cites the source of every figure. Provider-agnostic LLM layer (OpenAI, Bedrock, Gemini, Ollama), ~30k lines of Python, 1,600+ offline tests.<br/>`Python` `FastAPI` `Pydantic v2` `Structured Outputs` `Docker` `AWS EC2` | [Case study](https://mell-carbajal.pages.dev/#proyectos) |
-| **Stable Diffusion + LoRA**<br/><sub>Course project · team of 4</sub> | 🎨 Generative AI | **More realistic food images.** Fine-tuned Stable Diffusion v1-4 with LoRA on Food-101 and evaluated it with FID and side-by-side comparisons. My role: model implementation.<br/>`PyTorch` `Diffusers` `PEFT / LoRA` `Colab` | [Details](https://mell-carbajal.pages.dev/#proyectos) |
-| **MoraPack Logistics Simulator**<br/><sub>Course project</sub> | 🚚 Optimization | **Plans air-cargo routes under SLA constraints.** Optimizes and simulates international air-cargo distribution with metaheuristics, with a Java backend and an interactive frontend to monitor deliveries.<br/>`Java` `Metaheuristics` `Simulation` | [Details](https://mell-carbajal.pages.dev/#proyectos) |
+<a href="https://mell-carbajal.pages.dev/#proyectos"><img src="assets/card-quipu.svg" alt="Quipu: an LLM agent that answers business questions with traceable evidence. Question, planner, semantic layer, clarify, orchestrator, answer." width="100%"/></a>
 
-<sub>Thesis code is private while under academic review. The interactive demo and full case study live on my <a href="https://mell-carbajal.pages.dev">portfolio</a>.</sub>
+<p>
+  <a href="https://mell-carbajal.pages.dev/#proyectos"><img src="assets/card-sd-lora.svg" alt="Stable Diffusion + LoRA: fine-tuned SD v1-4 for realistic food images, evaluated with FID" width="49%"/></a>
+  <a href="https://mell-carbajal.pages.dev/#proyectos"><img src="assets/card-morapack.svg" alt="MoraPack Logistics Simulator: air-cargo routing with metaheuristics" width="49%"/></a>
+</p>
+
+<sub>Thesis code stays private while under academic review; the interactive demo and full case study live on my <a href="https://mell-carbajal.pages.dev">portfolio</a>.</sub>
 
 ## 💼 Experience
 
