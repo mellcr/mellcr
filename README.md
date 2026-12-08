@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://mell-carbajal.pages.dev"><img src="https://img.shields.io/badge/Portfolio-mell--carbajal.pages.dev-8b5cf6?style=for-the-badge&logo=astro&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/mell-carbajal"><img src="https://img.shields.io/badge/LinkedIn-mell--carbajal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:mell.carbajalr@pucp.edu.pe"><img src="https://img.shields.io/badge/Email-mell.carbajalr@pucp.edu.pe-6d28d9?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a>
+  <a href="mailto:mell.carbajalr@pucp.edu.pe"><img src="https://img.shields.io/badge/Email-Write%20me-6d28d9?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a>
 </p>
 
 <p align="center">
@@ -41,35 +41,11 @@
 
 ## 🛠️ Stack
 
-**AI & LLMs**<br/>
-<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI"/>
-<img src="https://img.shields.io/badge/AWS%20Bedrock-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS Bedrock"/>
-<img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
-<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
-<img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"/>
-<img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic"/>
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-
-**Languages, backend & data**<br/>
-<img src="https://skillicons.dev/icons?i=py,java,fastapi,mysql,pytorch&theme=dark" alt="Python, Java, FastAPI, MySQL, PyTorch"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
-<img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
-<img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle"/>
-
-**Cloud & tools**<br/>
-<img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,vscode&theme=dark" alt="AWS, Docker, Git, GitHub, Linux, VS Code"/>
-
-**BI & automation**<br/>
-<img src="https://img.shields.io/badge/Sigma-1E1E1E?style=flat-square" alt="Sigma"/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
-<img src="https://img.shields.io/badge/Power%20Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white" alt="Power Automate"/>
+<img src="assets/stack.svg" alt="Stack. AI and LLMs: OpenAI, AWS Bedrock, Gemini, Ollama, Structured Outputs, agents and tool use, LLM-as-judge, Claude Code, Hugging Face, PyTorch. Backend: Python, FastAPI, Pydantic, REST APIs, Java, pytest. Data: SQL, Databricks, Pandas, MySQL, Oracle, Sigma, Power BI, Power Automate. Cloud and tools: AWS EC2 and RDS, Docker, Git, GitHub, Linux, Jupyter." width="100%"/>
 
 ## 🌱 Currently learning
 
-![In progress](https://img.shields.io/badge/in%20progress-AWS%20Agentic%20AI%20Demonstrated-8b5cf6?style=flat-square)
-![In progress](https://img.shields.io/badge/in%20progress-Advanced%20MCP%20Topics%20(Anthropic)-8b5cf6?style=flat-square)
-![In progress](https://img.shields.io/badge/in%20progress-Databricks%20AI%20Agent%20Fundamentals-8b5cf6?style=flat-square)
+`AWS Agentic AI Demonstrated` · `AWS Databases for Agentic AI Demonstrated` · `Advanced MCP Topics (Anthropic)` · `Databricks AI Agent Fundamentals`
 
 ## 🎓 Education & community
 
